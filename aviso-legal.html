@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviso Legal | Oasis Barber 33</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --color-black: #1a1a1a;
+            --color-dark-gray: #2d2d2d;
+            --color-gray: #4a4a4a;
+            --color-light-gray: #f5f5f5;
+            --color-white: #ffffff;
+            --color-turquoise: #20b2aa;
+            --color-turquoise-dark: #1a8f8a;
+            --color-turquoise-light: #5fd4cd;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--color-black);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-color: #f9f9f9;
+        }
+
+        /* Header */
+        header {
+            background: rgba(26, 26, 26, 0.95);
+            backdrop-filter: blur(10px);
+            color: var(--color-white);
+            padding: 0.5rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.5);
+            transition: all 0.3s;
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+            filter: drop-shadow(0 0 10px rgba(32, 178, 170, 0.3));
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--color-white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-turquoise);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-turquoise);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .btn-reserva {
+            background: var(--color-turquoise);
+            color: var(--color-white);
+            padding: 0.6rem 1.2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(32, 178, 170, 0.3);
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        .btn-reserva:hover {
+            background: var(--color-turquoise-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(32, 178, 170, 0.4);
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--color-white);
+        }
+
+        /* Main Content */
+        .legal-container {
+            max-width: 1200px;
+            margin: 100px auto 50px;
+            padding: 0 1rem;
+        }
+
+        .legal-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: linear-gradient(135deg, var(--color-dark-gray) 0%, var(--color-black) 100%);
+            color: var(--color-white);
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .legal-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--color-white);
+        }
+
+        .legal-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .legal-content {
+            background: var(--color-white);
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .legal-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .legal-section h2 {
+            font-size: 1.8rem;
+            color: var(--color-turquoise);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--color-turquoise-light);
+        }
+
+        .legal-section h3 {
+            font-size: 1.4rem;
+            color: var(--color-dark-gray);
+            margin: 1.5rem 0 0.8rem;
+        }
+
+        .legal-section p {
+            margin-bottom: 1rem;
+            color: var(--color-gray);
+        }
+
+        .legal-section ul, .legal-section ol {
+            margin: 1rem 0 1rem 2rem;
+            color: var(--color-gray);
+        }
+
+        .legal-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight {
+            background-color: rgba(32, 178, 170, 0.1);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--color-turquoise);
+            margin: 1.5rem 0;
+        }
+
+        .highlight p {
+            margin-bottom: 0;
+        }
+
+        .back-to-home {
+            display: inline-block;
+            margin-top: 2rem;
+            color: var(--color-turquoise);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .back-to-home:hover {
+            color: var(--color-turquoise-dark);
+            transform: translateX(5px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--color-black);
+            color: var(--color-white);
+            padding: 2rem 1rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--color-turquoise);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: var(--color-light-gray);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--color-turquoise);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 35px;
+            height: 35px;
+            background: var(--color-dark-gray);
+            border-radius: 50%;
+            color: var(--color-white);
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--color-turquoise);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-dark-gray);
+            color: var(--color-gray);
+            font-size: 0.9rem;
+        }
+
+        .legal-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .legal-links a {
+            color: var(--color-light-gray);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: color 0.3s;
+        }
+
+        .legal-links a:hover {
+            color: var(--color-turquoise);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background: rgba(26, 26, 26, 0.98);
+                backdrop-filter: blur(10px);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                padding: 2rem 0;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+                gap: 0;
+            }
+
+            .nav-links li {
+                margin: 1rem 0;
+            }
+
+            .nav-links.active {
+                left: 0;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+            
+            .btn-reserva {
+                margin-top: 1rem;
+            }
+
+            .legal-header h1 {
+                font-size: 2rem;
+            }
+
+            .legal-content {
+                padding: 2rem 1.5rem;
+            }
+
+            .legal-section h2 {
+                font-size: 1.5rem;
+            }
+
+            .legal-section h3 {
+                font-size: 1.2rem;
+            }
+        }
+
+        @media (min-width: 768px) {
+            nav {
+                padding: 0 2rem;
+            }
+            
+            .logo img {
+                height: 60px;
+            }
+            
+            .nav-links {
+                gap: 3rem;
+            }
+            
+            .nav-links a {
+                font-size: 1.1rem;
+            }
+            
+            .btn-reserva {
+                padding: 0.75rem 1.5rem;
+                font-size: 1rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .footer-content {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/5e066273-00e7-41bb-a441-4a11cace942c" alt="Oasis Barber 33">
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#quienes-somos">Quiénes Somos</a></li>
+                <li><a href="index.html#servicios">Servicios</a></li>
+                <li><a href="index.html#galeria">Galería</a></li>
+                <li><a href="index.html#resenas">Reseñas</a></li>
+                <li><a href="index.html#ubicacion">Ubicación</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+            <a href="https://oasisbarber33.booksy.com" target="_blank" class="btn-reserva">Reservar Cita</a>
+            <div class="mobile-menu" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="legal-container">
+        <div class="legal-header">
+            <h1>Aviso Legal</h1>
+            <p>Última actualización: Enero 2025</p>
+        </div>
+
+        <div class="legal-content">
+            <div class="legal-section">
+                <h2>1. Información General</h2>
+                <p>De acuerdo con el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa que el titular de este sitio web es:</p>
+                <ul>
+                    <li><strong>Denominación:</strong> Oasis Barber 33</li>
+                    <li><strong>Domicilio:</strong> Av. de Can Boada del Pi, 8, Terrassa, Barcelona</li>
+                    <li><strong>Correo electrónico:</strong> oasisbarber33@gmail.com</li>
+                    <li><strong>Teléfono:</strong> +34 655 02 99 81</li>
+                </ul>
+            </div>
+
+            <div class="legal-section">
+                <h2>2. Condiciones de Uso</h2>
+                <h3>2.1. Aceptación de las Condiciones</h3>
+                <p>El acceso y uso de este sitio web atribuye la condición de USUARIO, que acepta, desde dicho acceso y/o uso, las presentes condiciones de uso. El USUARIO se obliga a utilizar el sitio web y sus servicios conforme a la ley, a la moral, al orden público y a lo establecido en estas condiciones.</p>
+
+                <h3>2.2. Modificaciones</h3>
+                <p>Oasis Barber 33 se reserva el derecho de modificar en cualquier momento las condiciones aquí establecidas, así como realizar cuantos cambios y modificaciones estime convenientes en el sitio web, pudiendo cambiar, suprimir o añadir tanto los contenidos y servicios que se presten a través del mismo como la forma en la que éstos aparezcan presentados o localizados.</p>
+
+                <h3>2.3. Uso Adecuado</h3>
+                <p>El USUARIO se compromete a hacer un uso adecuado de los contenidos y servicios que Oasis Barber 33 ofrece a través de su sitio web y a no emplearlos para:</p>
+                <ul>
+                    <li>Incurrir en actividades ilícitas, ilegales o contrarias a la buena fe y al orden público</li>
+                    <li>Difundir contenidos o propaganda de carácter racista, xenófobo, ilegal, pornográfico, de apología del terrorismo o que atente contra los derechos humanos</li>
+                    <li>Provocar daños en los sistemas físicos y lógicos de Oasis Barber 33, de sus proveedores o de terceras personas</li>
+                    <li>Intentar acceder y, en su caso, utilizar las cuentas de correo electrónico de otros usuarios y modificar o manipular sus mensajes</li>
+                </ul>
+            </div>
+
+            <div class="legal-section">
+                <h2>3. Propiedad Intelectual e Industrial</h2>
+                <p>Oasis Barber 33 por sí o como cesionaria, es titular de todos los derechos de propiedad intelectual e industrial de su página web, así como de los elementos contenidos en la misma (a título enunciativo, imágenes, sonido, audio, vídeo, software o textos; marcas o logotipos, combinaciones de colores, estructura y diseño, selección de materiales usados, programas de ordenador necesarios para su funcionamiento, acceso y uso, etc.).</p>
+                <p>Todos los derechos reservados. En virtud de lo dispuesto en los artículos 8 y 32.1, párrafo segundo, de la Ley de Propiedad Intelectual, quedan expresamente prohibidas la reproducción, la distribución y la comunicación pública, incluida su modalidad de puesta a disposición, de la totalidad o parte de los contenidos de esta página web, con fines comerciales, en cualquier soporte y por cualquier medio técnico, sin la autorización de Oasis Barber 33.</p>
+                <p>El USUARIO se compromete a respetar los derechos de Propiedad Intelectual e Industrial titularidad de Oasis Barber 33.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>4. Exclusión de Garantías y Responsabilidad</h2>
+                <p>Oasis Barber 33 no se hace responsable, en ningún caso, de los daños y perjuicios de cualquier naturaleza que pudieran ocasionar, a título enunciativo: errores u omisiones en los contenidos, falta de disponibilidad del portal o la transmisión de virus o programas maliciosos o lesivos en los contenidos, a pesar de haber adoptado todas las medidas tecnológicas necesarias para evitarlo.</p>
+                <p>Los contenidos de este sitio web tienen una finalidad meramente informativa y en ningún caso podrán considerarse como un sustituto del asesoramiento profesional alguno.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>5. Enlaces</h2>
+                <p>En el caso de que en el sitio web se dispusiesen enlaces o hipervínculos hacia otros sitios de Internet, Oasis Barber 33 no ejercerá ningún tipo de control sobre dichos sitios y contenidos. En ningún caso Oasis Barber 33 asumirá responsabilidad alguna por los contenidos de algún enlace perteneciente a un sitio web ajeno, ni garantizará la disponibilidad técnica, calidad, fiabilidad, exactitud, amplitud, veracidad, validez y constitucionalidad de cualquier material o información contenida en ninguno de dichos hipervínculos u otros sitios de Internet.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>6. Derecho de Exclusión</h2>
+                <p>Oasis Barber 33 se reserva el derecho a denegar o retirar el acceso a portal y/o los servicios ofrecidos sin necesidad de preaviso, a instancia propia o de un tercero, a aquellos usuarios que incumplan las presentes Condiciones Generales de Uso.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>7. Legislación Aplicable y Jurisdicción</h2>
+                <p>La relación entre Oasis Barber 33 y el USUARIO se regirá por la normativa española vigente y cualquier controversia se someterá a los Juzgados y tribunales de la ciudad de Terrassa, Barcelona.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>8. Protección de Datos</h2>
+                <p>Oasis Barber 33 cumple con las directrices del Reglamento General de Protección de Datos (RGPD) y con la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. Para más información, consulte nuestra <a href="politica-privacidad.html">Política de Privacidad</a>.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>9. Política de Cookies</h2>
+                <p>Oasis Barber 33 utiliza cookies para facilitar la relación de los visitantes con nuestro contenido y para permitir elaborar estadísticas sobre las visitas que recibe. Para más información, consulte nuestra <a href="politica-cookies.html">Política de Cookies</a>.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>10. Contacto</h2>
+                <p>Si tiene cualquier pregunta sobre las condiciones reflejadas en este Aviso Legal, puede contactar con nosotros a través de los siguientes medios:</p>
+                <ul>
+                    <li>Correo electrónico: oasisbarber33@gmail.com</li>
+                    <li>Teléfono: +34 655 02 99 81</li>
+                    <li>Dirección postal: Av. de Can Boada del Pi, 8, Terrassa, Barcelona</li>
+                </ul>
+            </div>
+
+            <div class="highlight">
+                <p><strong>Nota importante:</strong> El uso de este sitio web implica la aceptación plena y sin reservas de todas y cada una de las disposiciones incluidas en este Aviso Legal.</p>
+            </div>
+
+            <a href="index.html" class="back-to-home">
+                <i class="fas fa-arrow-left"></i> Volver a la página principal
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Oasis Barber 33</h3>
+                <p>Tu barbería de confianza en Terrassa. Profesionalidad, estilo y experiencia desde hace años.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/OasisBarber33" target="_blank" title="Síguenos en Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/oasisbarber33" target="_blank" title="Síguenos en Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://oasisbarber33.booksy.com" target="_blank" title="Reserva en Booksy">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <a href="index.html#quienes-somos">Quiénes Somos</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#galeria">Galería</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="index.html#ubicacion">Ubicación</a>
+                <a href="https://oasisbarber33.booksy.com" target="_blank">Reservar Cita</a>
+            </div>
+            <div class="footer-section">
+                <h3>Horario</h3>
+                <p>Lunes: 10:00 - 14:00</p>
+                <p>Martes: 10:00 - 14:00 / 16:00 - 20:30</p>
+                <p>Miércoles: 10:00 - 14:00 / 16:00 - 20:30</p>
+                <p>Jueves: 10:00 - 14:00 / 16:00 - 20:30</p>
+                <p>Viernes: 10:00 - 14:00 / 16:00 - 20:30</p>
+                <p>Sábado: 10:00 - 14:00</p>
+                <p>Domingo: Cerrado</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Av. de Can Boada del Pi, 8, Terrassa</p>
+                <p><i class="fas fa-phone"></i> +34 655 02 99 81</p>
+                <p><i class="fas fa-envelope"></i> oasisbarber33@gmail.com</p>
+            </div>
+        </div>
+        
+        <div class="legal-links">
+            <a href="aviso-legal.html">Aviso Legal</a>
+            <a href="politica-privacidad.html">Política de Privacidad</a>
+            <a href="politica-cookies.html">Política de Cookies</a>
+            <a href="terminos-condiciones.html">Términos y Condiciones</a>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Oasis Barber 33. Todos los derechos reservados. | Diseño web profesional</p>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle mobile menu
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

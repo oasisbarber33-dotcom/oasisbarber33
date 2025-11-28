@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Cookies | Oasis Barber 33</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --color-black: #1a1a1a;
+            --color-dark-gray: #2d2d2d;
+            --color-gray: #4a4a4a;
+            --color-light-gray: #f5f5f5;
+            --color-white: #ffffff;
+            --color-turquoise: #20b2aa;
+            --color-turquoise-dark: #1a8f8a;
+            --color-turquoise-light: #5fd4cd;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--color-black);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-color: #f9f9f9;
+        }
+
+        /* Header */
+        header {
+            background: rgba(26, 26, 26, 0.95);
+            backdrop-filter: blur(10px);
+            color: var(--color-white);
+            padding: 0.5rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.5);
+            transition: all 0.3s;
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+            filter: drop-shadow(0 0 10px rgba(32, 178, 170, 0.3));
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--color-white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-turquoise);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-turquoise);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .btn-reserva {
+            background: var(--color-turquoise);
+            color: var(--color-white);
+            padding: 0.6rem 1.2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(32, 178, 170, 0.3);
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        .btn-reserva:hover {
+            background: var(--color-turquoise-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(32, 178, 170, 0.4);
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--color-white);
+        }
+
+        /* Main Content */
+        .legal-container {
+            max-width: 1200px;
+            margin: 100px auto 50px;
+            padding: 0 1rem;
+        }
+
+        .legal-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding: 2rem;
+            background: linear-gradient(135deg, var(--color-dark-gray) 0%, var(--color-black) 100%);
+            color: var(--color-white);
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .legal-header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--color-white);
+        }
+
+        .legal-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .legal-content {
+            background: var(--color-white);
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .legal-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .legal-section h2 {
+            font-size: 1.8rem;
+            color: var(--color-turquoise);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--color-turquoise-light);
+        }
+
+        .legal-section h3 {
+            font-size: 1.4rem;
+            color: var(--color-dark-gray);
+            margin: 1.5rem 0 0.8rem;
+        }
+
+        .legal-section p {
+            margin-bottom: 1rem;
+            color: var(--color-gray);
+        }
+
+        .legal-section ul, .legal-section ol {
+            margin: 1rem 0 1rem 2rem;
+            color: var(--color-gray);
+        }
+
+        .legal-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .cookie-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        .cookie-table th, .cookie-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .cookie-table th {
+            background-color: var(--color-turquoise-light);
+            color: var(--color-dark-gray);
+            font-weight: 600;
+        }
+
+        .cookie-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .highlight {
+            background-color: rgba(32, 178, 170, 0.1);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--color-turquoise);
+            margin: 1.5rem 0;
+        }
+
+        .highlight p {
+            margin-bottom: 0;
+        }
+
+        .back-to-home {
+            display: inline-block;
+            margin-top: 2rem;
+            color: var(--color-turquoise);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .back-to-home:hover {
+            color: var(--color-turquoise-dark);
+            transform: translateX(5px);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--color-black);
+            color: var(--color-white);
+            padding: 2rem 1rem 1rem;
+            margin-top: 3rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--color-turquoise);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: var(--color-light-gray);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--color-turquoise);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 35px;
+            height: 35px;
+            background: var(--color-dark-gray);
+            border-radius: 50%;
+            color: var(--color-white);
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--color-turquoise);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-dark-gray);
+            color: var(--color-gray);
+            font-size: 0.9rem;
+        }
+
+        .legal-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .legal-links a {
+            color: var(--color-light-gray);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: color 0.3s;
+        }
+
+        .legal-links a:hover {
+            color: var(--color-turquoise);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background: rgba(26, 26, 26, 0.98);
+                backdrop-filter: blur(10px);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                padding: 2rem 0;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+                gap: 0;
+            }
+
+            .nav-links li {
+                margin: 1rem 0;
+            }
+
+            .nav-links.active {
+                left: 0;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+            
+            .btn-reserva {
+                margin-top: 1rem;
+            }
+
+            .legal-header h1 {
+                font-size: 2rem;
+            }
+
+            .legal-content {
+                padding: 2rem 1.5rem;
+            }
+
+            .legal-section h2 {
+                font-size: 1.5rem;
+            }
+
+            .legal-section h3 {
+                font-size: 1.2rem;
+            }
+
+            .cookie-table {
+                display: block;
+                overflow-x: auto;
+            }
+        }
+
+        @media (min-width: 768px) {
+            nav {
+                padding: 0 2rem;
+            }
+            
+            .logo img {
+                height: 60px;
+            }
+            
+            .nav-links {
+                gap: 3rem;
+            }
+            
+            .nav-links a {
+                font-size: 1.1rem;
+            }
+            
+            .btn-reserva {
+                padding: 0.75rem 1.5rem;
+                font-size: 1rem;
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .footer-content {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/5e066273-00e7-41bb-a441-4a11cace942c" alt="Oasis Barber 33">
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#quienes-somos">Quiénes Somos</a></li>
+                <li><a href="index.html#servicios">Servicios</a></li>
+                <li><a href="index.html#galeria">Galería</a></li>
+                <li><a href="index.html#resenas">Reseñas</a></li>
+                <li><a href="index.html#ubicacion">Ubicación</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+            <a href="https://oasisbarber33.booksy.com" target="_blank" class="btn-reserva">Reservar Cita</a>
+            <div class="mobile-menu" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="legal-container">
+        <div class="legal-header">
+            <h1>Política de Cookies</h1>
+            <p>Última actualización: Enero 2025</p>
+        </div>
+
+        <div class="legal-content">
+            <div class="legal-section">
+                <h2>1. ¿Qué son las Cookies?</h2>
+                <p>Las cookies son pequeños archivos de texto que se almacenan en su dispositivo (ordenador, tablet, smartphone) cuando visita nuestro sitio web. Estas cookies contienen información que se utiliza para mejorar su experiencia de navegación, recordar sus preferencias y analizar cómo interactúa con nuestro sitio.</p>
+                <p>Las cookies no contienen información personal identificable, pero pueden recopilar información sobre sus hábitos de navegación y preferencias.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>2. Tipos de Cookies que Utilizamos</h2>
+                <h3>2.1. Según la entidad que las gestiona</h3>
+                <ul>
+                    <li><strong>Cookies propias:</strong> Aquellas que se envían a su equipo desde nuestro dominio y son gestionadas por nosotros.</li>
+                    <li><strong>Cookies de terceros:</strong> Aquellas que se envían a su equipo desde un dominio no gestionado por nosotros, sino por otra entidad colaboradora.</li>
+                </ul>
+
+                <h3>2.2. Según el plazo de tiempo que permanecen activadas</h3>
+                <ul>
+                    <li><strong>Cookies de sesión:</strong> Diseñadas para recabar y almacenar datos mientras accede a nuestra web.</li>
+                    <li><strong>Cookies persistentes:</strong> Los datos siguen almacenados en su terminal y pueden ser accedidos y tratados durante un periodo definido.</li>
+                </ul>
+
+                <h3>2.3. Según su finalidad</h3>
+                <ul>
+                    <li><strong>Cookies técnicas:</strong> Permiten la navegación y utilización de las diferentes opciones o servicios.</li>
+                    <li><strong>Cookies de personalización:</strong> Permiten acceder al servicio con características predefinidas.</li>
+                    <li><strong>Cookies de análisis:</strong> Permiten el seguimiento y análisis del comportamiento de los usuarios.</li>
+                    <li><strong>Cookies publicitarias:</strong> Permiten la gestión de los espacios publicitarios.</li>
+                </ul>
+            </div>
+
+            <div class="legal-section">
+                <h2>3. Cookies Específicas que Utilizamos</h2>
+                <p>A continuación, detallamos las cookies específicas que utilizamos en nuestro sitio web:</p>
+                
+                <table class="cookie-table">
+                    <thead>
+                        <tr>
+                            <th>Cookie</th>
+                            <th>Tipo</th>
+                            <th>Duración</th>
+                            <th>Finalidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>cookie_consent</td>
+                            <td>Técnica / Propia</td>
+                            <td>1 año</td>
+                            <td>Recordar su elección sobre el uso de cookies</td>
+                        </tr>
+                        <tr>
+                            <td>_ga</td>
+                            <td>Análisis / Terceros (Google)</td>
+                            <td>2 años</td>
+                            <td>Distinguir usuarios para análisis estadístico</td>
+                        </tr>
+                        <tr>
+                            <td>_gid</td>
+                            <td>Análisis / Terceros (Google)</td>
+                            <td>24 horas</td>
+                            <td>Distinguir usuarios para análisis estadístico</td>
+                        </tr>
+                        <tr>
+                            <td>_gat</td>
+                            <td>Análisis / Terceros (Google)</td>
+                            <td>1 minuto</td>
+                            <td>Limitar el porcentaje de solicitudes</td>
+                        </tr>
+                        <tr>
+                            <td>session_id</td>
+                            <td>Técnica / Propia</td>
+                            <td>Sesión</td>
+                            <td>Mantener la sesión del usuario activa</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="legal-section">
+                <h2>4. Finalidad del Uso de Cookies</h2>
+                <p>Utilizamos cookies por las siguientes razones:</p>
+                <ul>
+                    <li><strong>Funcionalidad esencial:</strong> Para que nuestro sitio web funcione correctamente</li>
+                    <li><strong>Preferencias:</strong> Para recordar sus ajustes y preferencias</li>
+                    <li><strong>Análisis:</strong> Para entender cómo los visitantes interactúan con nuestro sitio y mejorar su experiencia</li>
+                    <li><strong>Rendimiento:</strong> Para optimizar y medir el rendimiento de nuestro sitio web</li>
+                </ul>
+            </div>
+
+            <div class="legal-section">
+                <h2>5. Gestión de Cookies</h2>
+                <h3>5.1. Configuración del Navegador</h3>
+                <p>Puede configurar su navegador para aceptar o rechazar cookies, o para que le avise cuando una cookie se está enviando. A continuación, le proporcionamos enlaces a las instrucciones de los navegadores más populares:</p>
+                <ul>
+                    <li><a href="https://support.google.com/chrome/answer/95647" target="_blank">Google Chrome</a></li>
+                    <li><a href="https://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-sitios-web-rastrear-preferencias" target="_blank">Mozilla Firefox</a></li>
+                    <li><a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac" target="_blank">Safari</a></li>
+                    <li><a href="https://support.microsoft.com/es-es/microsoft-edge/eliminar-las-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank">Microsoft Edge</a></li>
+                </ul>
+
+                <h3>5.2. Herramientas de Terceros</h3>
+                <p>Existen herramientas de terceros disponibles online que permiten a los usuarios detectar las cookies en cada sitio web que visitan y gestionar su desactivación.</p>
+
+                <h3>5.3. Consecuencias de la Desactivación</h3>
+                <p>Si decide desactivar las cookies, debe tener en cuenta que algunas funcionalidades de nuestro sitio web podrían no estar disponibles o no funcionar correctamente.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>6. Actualizaciones de la Política de Cookies</h2>
+                <p>Esta Política de Cookies puede ser actualizada periódicamente para adaptarse a cambios legislativos, técnicos o de funcionamiento de nuestro sitio web. Le recomendamos que la revise regularmente.</p>
+                <p>Las modificaciones significativas serán notificadas mediante un aviso destacado en nuestro sitio web o, cuando sea necesario, mediante otros medios de comunicación.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>7. Consentimiento</h2>
+                <p>Al hacer clic en "Aceptar" en nuestro banner de cookies, o al continuar navegando por nuestro sitio web después de haber sido informado sobre el uso de cookies, usted acepta el uso de cookies de acuerdo con esta política.</p>
+                <p>Puede retirar su consentimiento en cualquier momento eliminando las cookies almacenadas y configurando su navegador para rechazar cookies.</p>
+            </div>
+
+            <div class="legal-section">
+                <h2>8. Contacto</h2>
+                <p>Si tiene alguna pregunta sobre nuestra Política de Cookies, puede contactarnos:</p>
+                <ul>
+                    <li>Por correo electrónico: oasisbarber33@gmail.com</li>
+                    <li>Por teléfono: +34 655 02 99 81</li>
+                    <li>Presencialmente: Av. de Can Boada del Pi, 8, Terrassa, Barcelona</li>
+                </ul>
+            </div>
+
+            <div class="highlight">
+                <p><strong>Nota importante:</strong> El uso de cookies es necesario para el correcto funcionamiento de nuestro sitio web y para proporcionarle la mejor experiencia posible.</p>
+            </div>
+
+            <a href="index.html" class="back-to-home">
+                <i class="fas fa-arrow-left"></i> Volver a la página principal
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Oasis Barber 33</h3>
+                <p>Tu barbería de confianza en Terrassa. Profesionalidad, estilo y experiencia desde hace años.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/OasisBarber33" target="_blank" title="Síguenos en Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/oasisbarber33" target="_blank" title="Síguenos en Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://oasisbarber33.booksy.com" target="_blank" title="Reserva en Booksy">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <a href="index.html#quienes-somos">Quiénes Somos</a>
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#galeria">Galería</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="index.html#ubicacion">Ubicación</a>
+                <a href="https://oasisbarber33.booksy.com" target="_blank">Reservar Cita</a>
+            </div>
+            <div class="footer-section">
+                <h3>Horario</h3>
+                <p>Lunes: 10:00 - 14:00</p>
+                <p>Martes: 10:00 - 14:00 / 16:00 - 20:30</p>
+                <p>Miércoles: 10:00 - 14:00 / 16:00 - 20:30</p>
+                <p>Jueves: 10:00 - 14:00 / 16:00 - 20:30</p>
+                <p>Viernes: 10:00 - 14:00 / 16:00 - 20:30</p>
+                <p>Sábado: 10:00 - 14:00</p>
+                <p>Domingo: Cerrado</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Av. de Can Boada del Pi, 8, Terrassa</p>
+                <p><i class="fas fa-phone"></i> +34 655 02 99 81</p>
+                <p><i class="fas fa-envelope"></i> oasisbarber33@gmail.com</p>
+            </div>
+        </div>
+        
+        <div class="legal-links">
+            <a href="aviso-legal.html">Aviso Legal</a>
+            <a href="politica-privacidad.html">Política de Privacidad</a>
+            <a href="politica-cookies.html">Política de Cookies</a>
+            <a href="terminos-condiciones.html">Términos y Condiciones</a>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Oasis Barber 33. Todos los derechos reservados. | Diseño web profesional</p>
+        </div>
+    </footer>
+
+    <script>
+        // Toggle mobile menu
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
